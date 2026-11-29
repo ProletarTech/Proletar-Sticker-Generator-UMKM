@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://proletartech-1.github.io/ProletarTech-Sticker-Studio/sitemap.xml
+Sitemap: https://proletartech.github.io/Proletar-Sticker-Generator-UMKM/sitemap.xml
