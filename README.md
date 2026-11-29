@@ -1,5 +1,32 @@
 # Proletar Sticker Studio
 
+Free Online Sticker Generator for UMKM.
+
+Proletar Sticker Studio is a browser-based sticker
+design and print preparation application developed
+by ProletarTech.
+
+## Features
+
+- Sticker Sheet Generator
+- A3, A3+ and Custom Paper Layout
+- Die Cut and Kiss Cut
+- Vectorize Image to SVG
+- Background Removal
+- Image Upscaling
+- Print-Ready PDF Export
+- SVG and PNG Export
+- CorelDRAW-Compatible Workflow
+
+## Live Application
+
+https://proletartech.github.io/Proletar-Sticker-Generator-UMKM/
+
+## Developer
+
+ProletarTech
+https://github.com/ProletarTech# Proletar Sticker Studio
+
 The repository root is the complete static web app/PWA. [index.html](./index.html) is the single app entry point; its icons, manifest, service worker, and supporting pages are alongside it.
 
 The GitHub Pages workflow publishes the repository root. Open the published site over HTTPS to install the PWA and use its offline support. The app can also be opened locally, but service workers require HTTPS or localhost.
