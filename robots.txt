@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://proletartech.github.io/Proletar-Sticker-Generator-UMKM/sitemap.xml
+  
