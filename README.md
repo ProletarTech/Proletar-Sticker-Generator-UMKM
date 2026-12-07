@@ -56,7 +56,8 @@ The experimental RGB PDF exports can create a full sheet, artwork only, vector c
 Images uploaded directly to Sticker Sheet are not vectorized automatically. Vectorize (SVG) results sent to Sticker Sheet retain their completed paths and matching trace settings, so PDF export reuses them instead of tracing the SVG again. If settings changed before sending, Vectorize updates the trace before transfer.
 
 Long PDF/SVG render and export tasks, vectorize image preparation, Cut Image PNG creation, background removal, and upscaling can be canceled while processing. Cancellation is checked between rendering cells or pixel chunks; an in-progress synchronous canvas draw, image encode, or PDF image-compression call must finish first. Canceled work is not offered as a completed output.
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/proletartech/proletar-sticker-generator-umkm?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of proletartech/proletar-sticker-generator-umkm](https://gitdiagram.com/proletartech/proletar-sticker-generator-umkm/diagram.png)](https://gitdiagram.com/proletartech/proletar-sticker-generator-umkm?utm_source=readme&utm_medium=picture)
 ## License
 
 See [LICENSE](./LICENSE) and [NOTICE.md](./NOTICE.md). Third-party libraries retain their own licenses.
